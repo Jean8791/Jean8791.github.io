@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jean8791.github.io/sitemap.xml
